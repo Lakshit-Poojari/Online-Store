@@ -1,0 +1,39 @@
+.hero{
+    width: 100% !important;
+}
+
+.text{
+    width: 50% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important; 
+    align-items: center !important;      
+    text-align: center !important; 
+}
+
+.img{
+    width: 50% !important;
+    position: relative !important;
+}
+
+
+.text-para{
+    text-align: justify !important;
+    max-width: 60% !important; 
+}
+
+.family_photo{
+    width: 75% !important;
+    height: 100% !important;
+    
+}
+
+.bgcolor{
+    background-color: beige !important;
+    width: 48% !important;
+    height: 90% !important;
+    position: absolute !important;
+    z-index: -1 !important;
+    bottom: 20% !important;
+    left: 10% !important;
+}

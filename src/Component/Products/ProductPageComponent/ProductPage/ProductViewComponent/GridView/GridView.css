@@ -1,0 +1,23 @@
+.product_card{
+    width: 30% !important;
+    position: relative !important;
+}
+
+.prod_img{
+    
+    width: 100% !important;
+   
+}
+
+.imgs{
+    height: 100% !important;
+    width: 100% !important;
+}
+
+/* .category{
+    position: absolute !important;
+    background-color: aquamarine !important;
+    top: 10% !important;
+    right: 10% !important;
+    border-radius: 20px !important;
+} */

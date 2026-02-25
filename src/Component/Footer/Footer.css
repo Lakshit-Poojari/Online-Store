@@ -1,0 +1,77 @@
+.floats{
+    background-color: beige !important;
+    width: 70% !important;
+    position: absolute !important;
+    bottom: 90% !important;
+    right: 15% !important;
+    z-index: 1 !important;
+    border-radius: 15px !important;
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    height: 100px !important;
+}
+
+.float-btn{
+    display: flex !important;
+    width: 50% !important;
+    justify-content: center !important;
+}
+
+.float-text{
+    display: flex !important;
+    width: 50% !important;
+    justify-content: center !important;
+}
+
+.footer-main{
+    background-color: blue !important;
+    width: 100% !important;
+    position: relative !important;
+    margin-top: 1px !important;
+}
+
+.texts{
+    color: white !important;
+    text-align: justify !important;
+}
+
+.static-row{
+    width: 100% !important;
+}
+
+.icon{
+    color: white !important;
+    font-size: 100% !important;
+}
+
+.icon-border{
+    border: 2px solid white !important;
+    border-radius: 50% !important;
+
+    width: 44px !important;
+    height: 44px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 6px !important;
+}
+
+.main-icon{
+    display: flex !important;
+    gap: 12px !important;
+    flex-wrap: wrap !important;
+}
+
+@media (max-width: 768px){
+    .texts{
+        text-align: center !important;
+    }
+
+    .main-icon{
+        justify-content: center !important;
+    }
+}

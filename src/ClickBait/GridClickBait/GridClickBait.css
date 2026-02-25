@@ -1,0 +1,28 @@
+.product_card{
+    position: relative !important;
+}
+
+.prod_img{
+    width: 100% !important;
+}
+
+.imgs{
+    height: 100% !important;
+    width: 100% !important;
+}
+
+.category{
+    position: absolute !important;
+    background-color: aquamarine !important;
+    top: 1% !important;
+    right: 1% !important;
+    border-radius: 20px !important;
+}
+
+.clickbait_row{
+    width: 100% ;
+}
+
+.clickbait{
+    width: 100% ;
+}

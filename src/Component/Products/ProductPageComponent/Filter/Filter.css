@@ -1,0 +1,13 @@
+.category-btn{
+    border: none !important;
+    background-color: white !important;
+
+}
+
+.clear-btn{
+    background-color: blue !important;
+    color: white !important;
+    border: none !important;
+    font-size: medium !important;
+    border-radius: 10px !important;
+}

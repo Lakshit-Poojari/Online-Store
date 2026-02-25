@@ -1,0 +1,11 @@
+.prod_img img{
+    width: 100% !important;
+    height: 80% !important;
+}
+
+@media (min-width: 992px) {
+    .col-lg-6 {
+        flex: 0 0 auto;
+        width: 45% !important;
+    }
+}

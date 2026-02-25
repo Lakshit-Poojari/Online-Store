@@ -1,0 +1,23 @@
+/* .btn{
+    background-color: blue !important;
+    color: white !important;
+} */
+
+.input{
+  border: 2px solid rgb(195, 153, 234) !important;
+  box-shadow: none !important;
+  outline: none !important;
+  width: 20% !important;
+  height: 50px;
+}
+
+.input:focus {
+  border-color: rgb(195, 153, 234) !important;
+  box-shadow: none !important;
+}
+
+.form{
+    display: flex !important;
+    align-items: center !important;
+    flex-direction: column !important;
+}

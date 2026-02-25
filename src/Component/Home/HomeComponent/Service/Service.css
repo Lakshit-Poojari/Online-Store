@@ -1,0 +1,45 @@
+.service-row{
+    width: 100% !important;
+    justify-content: center !important;
+    gap: 20px !important;
+}
+
+.service{ 
+    height: 300px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;  
+    align-items: center !important;
+    text-align: center !important;
+    height: 350px !important;
+}
+
+.service_2{
+    gap: 20px !important;
+}
+
+.service-content{
+    background-color: beige !important;
+    width: 25% !important;
+    border-radius: 0% !important;
+}
+
+.col_2{
+    width: 100% !important;
+    display: flex;
+    justify-content: center !important;
+    align-items: center !important;
+    height: 50% !important;
+}
+
+.service-icon{
+    font-size: 70px !important;
+    background-color: white !important;
+    border-radius: 50% !important;     
+    padding: 12px !important;           
+    color: blue !important;  
+}
+
+h5{
+    color: black !important;
+}

@@ -1,0 +1,22 @@
+.compan_main{
+    background-color: rgb(246, 248, 250);
+}
+
+.company_heading{
+    text-align: center !important;
+}
+
+.company{
+  text-align: center !important;  
+  align-items: center !important;         
+  justify-content: center !important;
+  margin: 40px 0 !important; 
+}
+
+.company img {
+  width: 80%;          
+  height: auto;
+  margin: 10px 20px;
+  filter: grayscale(100%);     
+  transition: all 0.3s ease;
+}

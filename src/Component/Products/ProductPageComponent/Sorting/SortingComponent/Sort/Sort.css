@@ -1,0 +1,10 @@
+.Active{
+    background-color: rgb(86, 84, 83) !important;
+    color: White;
+    border-radius: 2px;
+}
+
+.sorting{
+    background-color: rgb(255, 255, 255);
+    border: none !important;
+}
