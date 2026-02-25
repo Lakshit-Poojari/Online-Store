@@ -9,10 +9,11 @@ import { FilterContextProvider } from './Context/FilterContext.jsx';
 import { CartProvider } from './Context/CartContext.jsx';
 import { Auth0Provider } from '@auth0/auth0-react';
 
+
 createRoot(document.getElementById('root')).render(
   <Auth0Provider
-      domain="dev-b20tq5xqtqv10yi3.us.auth0.com"
-      clientId="iXke3ZvsxZzMSbIKpDqAXLt7GA7uNBku"
+      domain={import.meta.env.VITE_AUTH0_DOMAIN}
+  clientId={import.meta.env.VITE_AUTH0_CLIENT_ID}
       authorizationParams={{
         redirect_uri: window.location.origin
       }}
