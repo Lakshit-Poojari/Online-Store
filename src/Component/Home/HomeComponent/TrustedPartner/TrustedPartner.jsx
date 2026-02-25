@@ -4,7 +4,7 @@ import zeina from "../../../../assets/Images/zeina.png"
 import circle from "../../../../assets/Images/circle.png"
 import heart from "../../../../assets/Images/heart.png"
 import logic from "../../../../assets/Images/logic.png"
-import chartz from "../../../../assets/Images/chartz.png"
+import chartz from "../../../../assets/Images/Chartz.png"
 
 function TrustedPartner() {
   return (
