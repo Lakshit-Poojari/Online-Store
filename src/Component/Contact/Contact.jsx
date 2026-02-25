@@ -1,5 +1,5 @@
 import React from 'react'
-import "./contact.css"
+import "./Contact.css"
 import { Button } from 'react-bootstrap'
 import { useAuth0 } from '@auth0/auth0-react';
 
